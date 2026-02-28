@@ -10,7 +10,7 @@ SP500_TICKERS = [
     "AMT","PLD","CCI","EQIX","SPG","LIN","APD","ECL","DIS","NFLX"
 ]
 
-API_KEY = "DLW32QUQ72586WAX"
+API_KEY = "you are not stealing my api key bruh"
 SLEEP_SECONDS = 15  # free tier safety
 
 def fetch_earnings_alpha(ticker):
